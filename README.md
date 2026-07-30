@@ -25,16 +25,25 @@ The app currently uses:
 Place app screenshots inside `screenshots/` and use these slots to show the product flow.
 
 **Overview**
-![Dashboard overview](screenshots/dashboard.png)
+
+<img width="1472" height="228" alt="image" src="https://github.com/user-attachments/assets/bb94598f-3d18-41ff-8499-11d97fb2fc25" />
+<br><br>
 
 **New Entry**
-![New ride entry](screenshots/add-entry.png)
+
+<img width="1740" height="672" alt="image" src="https://github.com/user-attachments/assets/7429bd69-9316-4f64-b2bd-6554bb899977" />
+<br><br>
 
 **Records**
-![Ride records](screenshots/records-table.png)
+
+<img width="1720" height="557" alt="image" src="https://github.com/user-attachments/assets/196e60c6-af35-4f15-85bd-b78eb055ef37" />
+<br><br>
 
 **Growth**
-![Growth chart](screenshots/growth-graph.png)
+
+<img width="1747" height="478" alt="image" src="https://github.com/user-attachments/assets/2bc76414-a5d6-4d23-984b-05f8723d55f0" />
+<img width="1716" height="406" alt="image" src="https://github.com/user-attachments/assets/32ec5d63-13ee-4279-b71a-3237919a9983" />
+<br><br>
 
 ## Project Structure
 
